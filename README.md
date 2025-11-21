@@ -1,0 +1,1 @@
+Automated test script designed to validate the checkout flow on the Slot NG web application using Selenium IDE. This test covers user login, product selection, cart interactions, address selection, payment initiation, invalid card verification, and overall payment handling
