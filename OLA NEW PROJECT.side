@@ -1,0 +1,384 @@
+{
+  "id": "6d52887b-e441-4b41-9b58-32921a83b4ab",
+  "version": "2.0",
+  "name": "OLA NEW PROJECT",
+  "url": "https://slot.ng",
+  "tests": [{
+    "id": "a73eea99-685c-4f1f-a157-560afb5806d6",
+    "name": "InvalidCardPayment",
+    "commands": [{
+      "id": "2666e6bb-3007-4d50-bdf5-044b37918d31",
+      "comment": "",
+      "command": "open",
+      "target": "/index.php/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "05c5f2dc-8c82-4848-bc49-e25ef6aaec01",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1295x687",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "c29f7856-a578-4b1b-b2f3-a9fcd2a33837",
+      "comment": "",
+      "command": "click",
+      "target": "css=.link .text",
+      "targets": [
+        ["css=.link .text", "css:finder"],
+        ["xpath=//body[@id='html-body']/div[3]/header/div/div[2]/div/div/div[3]/ul/li[4]/ul/li/a/span", "xpath:idRelative"],
+        ["xpath=//li[4]/ul/li/a/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Sign In')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "9fb5c4ae-f9b3-4e2c-aaa4-3bcf41d5a25a",
+      "comment": "",
+      "command": "click",
+      "target": "id=email",
+      "targets": [
+        ["id=email", "id"],
+        ["name=login[username]", "name"],
+        ["css=#email", "css:finder"],
+        ["xpath=//input[@id='email']", "xpath:attributes"],
+        ["xpath=//form[@id='login-form']/fieldset/div[2]/div/input", "xpath:idRelative"],
+        ["xpath=//fieldset/div[2]/div/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "e7cf6f04-6bb5-4069-a062-2afad072742b",
+      "comment": "",
+      "command": "type",
+      "target": "id=email",
+      "targets": [
+        ["id=email", "id"],
+        ["name=login[username]", "name"],
+        ["css=#email", "css:finder"],
+        ["xpath=//input[@id='email']", "xpath:attributes"],
+        ["xpath=//form[@id='login-form']/fieldset/div[2]/div/input", "xpath:idRelative"],
+        ["xpath=//fieldset/div[2]/div/input", "xpath:position"]
+      ],
+      "value": "testuser@example.com"
+    }, {
+      "id": "dacfe4cc-54d1-451e-80e2-b1cb245fe90d",
+      "comment": "",
+      "command": "click",
+      "target": "id=password",
+      "targets": [
+        ["id=password", "id"],
+        ["name=login[password]", "name"],
+        ["css=#password", "css:finder"],
+        ["xpath=//input[@id='password']", "xpath:attributes"],
+        ["xpath=//form[@id='login-form']/fieldset/div[3]/div/input", "xpath:idRelative"],
+        ["xpath=//fieldset/div[3]/div/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "24c56e48-643c-4771-9ebb-ef9efd4876c2",
+      "comment": "",
+      "command": "type",
+      "target": "id=password",
+      "targets": [
+        ["id=password", "id"],
+        ["name=login[password]", "name"],
+        ["css=#password", "css:finder"],
+        ["xpath=//input[@id='password']", "xpath:attributes"],
+        ["xpath=//form[@id='login-form']/fieldset/div[3]/div/input", "xpath:idRelative"],
+        ["xpath=//fieldset/div[3]/div/input", "xpath:position"]
+      ],
+      "value": "YourPasswordHere"
+    }, {
+      "id": "04c8c06e-bdd5-41fa-bd3f-d2734343c72c",
+      "comment": "",
+      "command": "click",
+      "target": "css=.primary:nth-child(1) > #send2",
+      "targets": [
+        ["css=.primary:nth-child(1) > #send2", "css:finder"],
+        ["xpath=(//button[@id='send2'])[2]", "xpath:attributes"],
+        ["xpath=//form[@id='login-form']/fieldset/div[6]/div/button", "xpath:idRelative"],
+        ["xpath=//div[6]/div/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "ed92a11d-d9f9-41a1-95bc-6bd2ff1b96bf",
+      "comment": "",
+      "command": "click",
+      "target": "css=.item-5 > .level-top > span",
+      "targets": [
+        ["css=.item-5 > .level-top > span", "css:finder"],
+        ["xpath=//main[@id='maincontent']/div[2]/div/div[2]/div/div/div/div/div/div/div/nav/ul/li/a/span", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div/div/div/div/div/div/nav/ul/li/a/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "3a33ce0b-0f88-44ad-9be6-62d74dac45e3",
+      "comment": "",
+      "command": "click",
+      "target": "css=.product-image-container-3456 .product-image-photo",
+      "targets": [
+        ["css=.product-image-container-3456 .product-image-photo", "css:finder"],
+        ["xpath=(//img[@alt='Itel RS4 12GB+256GB: Powerful Performance with Helio G99 and 50 MP Camera'])[2]", "xpath:img"],
+        ["xpath=//div[@id='product-item-info_3456']/div/a/span/span/img", "xpath:idRelative"],
+        ["xpath=//li[4]/div/div/a/span/span/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "65ead265-3c8c-4643-b533-8fc57be0a70c",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=#product-addtocart-button > span",
+      "targets": [
+        ["css=#product-addtocart-button > span", "css:finder"],
+        ["xpath=//button[@id='product-addtocart-button']/span", "xpath:idRelative"],
+        ["xpath=//div[4]/form/div/div/div[2]/button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "05904b4f-5859-4146-9144-e835f64d1ec3",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=#product-addtocart-button > span",
+      "targets": [
+        ["css=#product-addtocart-button > span", "css:finder"],
+        ["xpath=//button[@id='product-addtocart-button']/span", "xpath:idRelative"],
+        ["xpath=//div[4]/form/div/div/div[2]/button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "705be117-be39-4de8-995d-648f52583bff",
+      "comment": "",
+      "command": "click",
+      "target": "css=.product-info-main",
+      "targets": [
+        ["css=.product-info-main", "css:finder"],
+        ["xpath=//main[@id='maincontent']/div[2]/div/div[2]/div[2]", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div[2]/div[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "15487ed3-46a6-4ed6-be15-84bb62341988",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,358)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "181de659-0698-4157-a2a3-c3ac61d65523",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=#product-addtocart-button > span",
+      "targets": [
+        ["css=#product-addtocart-button > span", "css:finder"],
+        ["xpath=//button[@id='product-addtocart-button']/span", "xpath:idRelative"],
+        ["xpath=//div[4]/form/div/div/div[2]/button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c7aa0b06-e012-4f13-b788-b2782848f6de",
+      "comment": "",
+      "command": "click",
+      "target": "css=#product-addtocart-button > span",
+      "targets": [
+        ["css=#product-addtocart-button > span", "css:finder"],
+        ["xpath=//button[@id='product-addtocart-button']/span", "xpath:idRelative"],
+        ["xpath=//div[4]/form/div/div/div[2]/button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "abab8205-329f-4491-af53-b9db7ad8a0d4",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=#product-addtocart-button > span",
+      "targets": [
+        ["css=#product-addtocart-button > span", "css:finder"],
+        ["xpath=//button[@id='product-addtocart-button']/span", "xpath:idRelative"],
+        ["xpath=//div[4]/form/div/div/div[2]/button/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Added')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "2323f631-0d19-4d64-bc53-1b2e06a1341d",
+      "comment": "",
+      "command": "click",
+      "target": "css=.ajaxsuite-buttons > button:nth-child(2)",
+      "targets": [
+        ["css=.ajaxsuite-buttons > button:nth-child(2)", "css:finder"],
+        ["xpath=//button[@onclick=\"window.location.href='https://slot.ng/index.php/checkout/cart/';\"]", "xpath:attributes"],
+        ["xpath=//div[@id='mb-ajaxsuite-popup-wrapper']/div/div[3]/button[2]", "xpath:idRelative"],
+        ["xpath=//div[3]/button[2]", "xpath:position"],
+        ["xpath=//button[contains(.,'View Cart')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "c69e7322-3a35-4201-ac42-3fbeb8a9413e",
+      "comment": "",
+      "command": "click",
+      "target": "css=.checkout > span",
+      "targets": [
+        ["css=.checkout > span", "css:finder"],
+        ["xpath=//main[@id='maincontent']/div[3]/div/div[2]/div/div[2]/div[2]/ul/li/button/span", "xpath:idRelative"],
+        ["xpath=//li/button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "ea6950da-ad68-417e-a8e0-2ec01fd9439f",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,520)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "edd266b8-9bb3-4891-8d49-f6decfae9a2d",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,832)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "0d4554c2-5b4c-4078-b96a-e2504c3aa1a6",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.checkout",
+      "targets": [
+        ["css=.checkout", "css:finder"],
+        ["xpath=(//button[@type='button'])[3]", "xpath:attributes"],
+        ["xpath=//div[@id='co-place-order-area']/div[2]/div[2]/div/button", "xpath:idRelative"],
+        ["xpath=//div[2]/div[2]/div/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Place Order')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "ec9e9af1-c75a-407e-b897-4af3e65a708b",
+      "comment": "",
+      "command": "click",
+      "target": "css=.place-order-primary span",
+      "targets": [
+        ["css=.place-order-primary span", "css:finder"],
+        ["xpath=//div[@id='co-place-order-area']/div[2]/div[2]/div/button/span", "xpath:idRelative"],
+        ["xpath=//div[2]/div[2]/div/button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "0ece0ab3-cbff-4b5e-bf7e-4172b88b8142",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,942.3833618164062)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "bc658e00-9840-4279-989d-6f2729e31a22",
+      "comment": "",
+      "command": "click",
+      "target": "id=pan",
+      "targets": [
+        ["id=pan", "id"],
+        ["css=#pan", "css:finder"],
+        ["xpath=//input[@id='pan']", "xpath:attributes"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "653b25d5-c22d-4537-8f1a-7731702810a9",
+      "comment": "",
+      "command": "type",
+      "target": "id=pan",
+      "targets": [
+        ["id=pan", "id"],
+        ["css=#pan", "css:finder"],
+        ["xpath=//input[@id='pan']", "xpath:attributes"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "XXXX XXXX XXXX XXXX"
+    }, {
+      "id": "53dce39d-05ec-452b-b4f8-95a4f5821c6d",
+      "comment": "",
+      "command": "type",
+      "target": "id=expiryDate",
+      "targets": [
+        ["id=expiryDate", "id"],
+        ["css=#expiryDate", "css:finder"],
+        ["xpath=//input[@id='expiryDate']", "xpath:attributes"],
+        ["xpath=//div[3]/div/input", "xpath:position"]
+      ],
+      "value": "MM/YY"
+    }, {
+      "id": "128ed95f-ad19-4dd2-bcd2-5fb0fd4c124c",
+      "comment": "",
+      "command": "type",
+      "target": "id=cvv",
+      "targets": [
+        ["id=cvv", "id"],
+        ["css=#cvv", "css:finder"],
+        ["xpath=//input[@id='cvv']", "xpath:attributes"],
+        ["xpath=//div[3]/div[2]/input", "xpath:position"]
+      ],
+      "value": "XXX"
+    }, {
+      "id": "d22f5504-47fb-4dd1-9ccc-9706a6de4767",
+      "comment": "",
+      "command": "type",
+      "target": "id=PhoneNumber",
+      "targets": [
+        ["id=PhoneNumber", "id"],
+        ["css=#PhoneNumber", "css:finder"],
+        ["xpath=//input[@id='PhoneNumber']", "xpath:attributes"],
+        ["xpath=//div[4]/input", "xpath:position"]
+      ],
+      "value": "XXXX"
+    }, {
+      "id": "8a8cf45e-e756-4fbb-adf6-77aee874daa6",
+      "comment": "",
+      "command": "click",
+      "target": "css=.btn",
+      "targets": [
+        ["css=.btn", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//button", "xpath:position"],
+        ["xpath=//button[contains(.,'Pay')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "9289c6fe-1aaf-4b37-be08-db1367ae0a90",
+      "comment": "",
+      "command": "click",
+      "target": "id=maincontent",
+      "targets": [
+        ["id=maincontent", "id"],
+        ["css=#maincontent", "css:finder"],
+        ["xpath=//main[@id='maincontent']", "xpath:attributes"],
+        ["xpath=//body[@id='html-body']/div[3]/main", "xpath:idRelative"],
+        ["xpath=//main", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "7aa10ea9-6e4c-45ee-8d07-6f53618e5687",
+      "comment": "",
+      "command": "verifyText",
+      "target": "css=.message-error > div",
+      "targets": [
+        ["css=.message-error > div", "css:finder"],
+        ["xpath=//main[@id='maincontent']/div[2]/div[2]/div/div/div", "xpath:idRelative"],
+        ["xpath=//main/div[2]/div[2]/div/div/div", "xpath:position"]
+      ],
+      "value": "Transaction is not approved by RexPay."
+    }, {
+      "id": "d208656b-bc9e-4b7f-a015-7e2f73d0ad4c",
+      "comment": "",
+      "command": "close",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "056709b2-c625-476e-a379-72bb522f0804",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["a73eea99-685c-4f1f-a157-560afb5806d6"]
+  }],
+  "urls": ["https://slot.ng/"],
+  "plugins": []
+}

@@ -1,0 +1,13 @@
+# Ignore local secret files
+.env
+secrets.ps1
+run-tests.ps1
+
+# IDE/system files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+
+# Selenium IDE should be included, so don't ignore .side files or screenshots
